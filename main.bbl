@@ -1,0 +1,142 @@
+%%% -*-BibTeX-*-
+%%% Do NOT edit. File created by BibTeX with style
+%%% ACM-Reference-Format-Journals [18-Jan-2012].
+
+\begin{thebibliography}{7}
+
+%%% ====================================================================
+%%% NOTE TO THE USER: you can override these defaults by providing
+%%% customized versions of any of these macros before the \bibliography
+%%% command.  Each of them MUST provide its own final punctuation,
+%%% except for \shownote{} and \showURL{}.  The latter two
+%%% do not use final punctuation, in order to avoid confusing it with
+%%% the Web address.
+%%%
+%%% To suppress output of a particular field, define its macro to expand
+%%% to an empty string, or better, \unskip, like this:
+%%%
+%%% \newcommand{\showURL}[1]{\unskip}   % LaTeX syntax
+%%%
+%%% \def \showURL #1{\unskip}           % plain TeX syntax
+%%%
+%%% ====================================================================
+
+\ifx \showCODEN    \undefined \def \showCODEN     #1{\unskip}     \fi
+\ifx \showISBNx    \undefined \def \showISBNx     #1{\unskip}     \fi
+\ifx \showISBNxiii \undefined \def \showISBNxiii  #1{\unskip}     \fi
+\ifx \showISSN     \undefined \def \showISSN      #1{\unskip}     \fi
+\ifx \showLCCN     \undefined \def \showLCCN      #1{\unskip}     \fi
+\ifx \shownote     \undefined \def \shownote      #1{#1}          \fi
+\ifx \showarticletitle \undefined \def \showarticletitle #1{#1}   \fi
+\ifx \showURL      \undefined \def \showURL       {\relax}        \fi
+% The following commands are used for tagged output and should be
+% invisible to TeX
+\providecommand\bibfield[2]{#2}
+\providecommand\bibinfo[2]{#2}
+\providecommand\natexlab[1]{#1}
+\providecommand\showeprint[2][]{arXiv:#2}
+
+\bibitem[Clark et~al\mbox{.}(2021)]%
+        {clark2021human}
+\bibfield{author}{\bibinfo{person}{Elizabeth Clark}, \bibinfo{person}{Tal
+  August}, \bibinfo{person}{Sofia Serrano}, \bibinfo{person}{Nikita Haduong},
+  \bibinfo{person}{Suchin Gururangan}, {and} \bibinfo{person}{Noah~A. Smith}.}
+  \bibinfo{year}{2021}\natexlab{}.
+\newblock \showarticletitle{All That's ``Human'' Is Not Gold: Evaluating Human
+  Evaluation of Generated Text}. In \bibinfo{booktitle}{\emph{Proceedings of
+  the 59th Annual Meeting of the Association for Computational Linguistics and
+  the 11th International Joint Conference on Natural Language Processing
+  (Volume 1: Long Papers)}}. \bibinfo{publisher}{Association for Computational
+  Linguistics}, \bibinfo{address}{Online}, \bibinfo{pages}{7282--7296}.
+\newblock
+\href{https://doi.org/10.18653/v1/2021.acl-long.565}{doi:\nolinkurl{10.18653/v1/2021.acl-long.565}}
+
+
+\bibitem[Dai et~al\mbox{.}(2024)]%
+        {dai2024assessing}
+\bibfield{author}{\bibinfo{person}{Wei Dai}, \bibinfo{person}{Yi-Shan Tsai},
+  \bibinfo{person}{Jionghao Lin}, \bibinfo{person}{Ahmad Aldino},
+  \bibinfo{person}{Hua Jin}, \bibinfo{person}{Tongguang Li},
+  \bibinfo{person}{Dragan Ga{\v{s}}evi{\'{c}}}, {and}
+  \bibinfo{person}{Guanliang Chen}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Assessing the proficiency of large language models
+  in automatic feedback generation: {A}n evaluation study}.
+\newblock \bibinfo{journal}{\emph{Computers and Education: Artificial
+  Intelligence}}  \bibinfo{volume}{7}, Article \bibinfo{articleno}{100299}
+  (\bibinfo{year}{2024}), \bibinfo{numpages}{13}~pages.
+\newblock
+\href{https://doi.org/10.1016/j.caeai.2024.100299}{doi:\nolinkurl{10.1016/j.caeai.2024.100299}}
+
+
+\bibitem[Fleckenstein et~al\mbox{.}(2024)]%
+        {fleckenstein2024teachers}
+\bibfield{author}{\bibinfo{person}{Johanna Fleckenstein},
+  \bibinfo{person}{Jennifer Meyer}, \bibinfo{person}{Thorben Jansen},
+  \bibinfo{person}{Stefan~D. Keller}, \bibinfo{person}{Olaf K{\"o}ller}, {and}
+  \bibinfo{person}{Jens M{\"o}ller}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Do teachers spot {AI}? {E}valuating the
+  detectability of {AI}-generated texts among student essays}.
+\newblock \bibinfo{journal}{\emph{Computers and Education: Artificial
+  Intelligence}}  \bibinfo{volume}{6}, Article \bibinfo{articleno}{100209}
+  (\bibinfo{year}{2024}), \bibinfo{numpages}{10}~pages.
+\newblock
+\href{https://doi.org/10.1016/j.caeai.2024.100209}{doi:\nolinkurl{10.1016/j.caeai.2024.100209}}
+
+
+\bibitem[Liang et~al\mbox{.}(2024)]%
+        {liang2024llm}
+\bibfield{author}{\bibinfo{person}{Weixin Liang}, \bibinfo{person}{Yuhui
+  Zhang}, \bibinfo{person}{Hancheng Cao}, \bibinfo{person}{Binglu Wang},
+  \bibinfo{person}{Daisy Ding}, \bibinfo{person}{Xinyu Yang},
+  \bibinfo{person}{Kailas Vodrahalli}, \bibinfo{person}{Siyu He},
+  \bibinfo{person}{Daniel Smith}, \bibinfo{person}{Yian Yin},
+  \bibinfo{person}{Daniel McFarland}, {and} \bibinfo{person}{James Zou}.}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Can large language models provide useful feedback
+  on research papers? {A} large-scale empirical analysis}.
+\newblock \bibinfo{journal}{\emph{{NEJM AI}}} \bibinfo{volume}{1},
+  \bibinfo{number}{8} (\bibinfo{year}{2024}), \bibinfo{numpages}{12}~pages.
+\newblock
+\href{https://doi.org/10.1056/AIoa2400196}{doi:\nolinkurl{10.1056/AIoa2400196}}
+\newblock
+\shownote{arXiv:2310.01783}.
+
+
+\bibitem[Nicol et~al\mbox{.}(2014)]%
+        {nicol2014rethinking}
+\bibfield{author}{\bibinfo{person}{David Nicol}, \bibinfo{person}{Avril
+  Thomson}, {and} \bibinfo{person}{Caroline Breslin}.}
+  \bibinfo{year}{2014}\natexlab{}.
+\newblock \showarticletitle{Rethinking feedback practices in higher education:
+  a peer review perspective}.
+\newblock \bibinfo{journal}{\emph{Assessment \& Evaluation in Higher
+  Education}} \bibinfo{volume}{39}, \bibinfo{number}{1} (\bibinfo{year}{2014}),
+  \bibinfo{pages}{102--122}.
+\newblock
+\href{https://doi.org/10.1080/02602938.2013.795518}{doi:\nolinkurl{10.1080/02602938.2013.795518}}
+
+
+\bibitem[Sadasivan et~al\mbox{.}(2023)]%
+        {sadasivan2023ai}
+\bibfield{author}{\bibinfo{person}{Vinu~Sankar Sadasivan},
+  \bibinfo{person}{Aounon Kumar}, \bibinfo{person}{Sriram Balasubramanian},
+  \bibinfo{person}{Wenxiao Wang}, {and} \bibinfo{person}{Soheil Feizi}.}
+  \bibinfo{year}{2023}\natexlab{}.
+\newblock \bibinfo{title}{Can {AI}-Generated Text be Reliably Detected?}
+\newblock
+\showeprint[arxiv]{2303.11156}~[cs.LG]
+\href{https://doi.org/10.48550/arXiv.2303.11156}{doi:\nolinkurl{10.48550/arXiv.2303.11156}}
+
+
+\bibitem[Topping(2009)]%
+        {topping2009peer}
+\bibfield{author}{\bibinfo{person}{Keith~J. Topping}.}
+  \bibinfo{year}{2009}\natexlab{}.
+\newblock \showarticletitle{Peer Assessment}.
+\newblock \bibinfo{journal}{\emph{Theory Into Practice}} \bibinfo{volume}{48},
+  \bibinfo{number}{1} (\bibinfo{year}{2009}), \bibinfo{pages}{20--27}.
+\newblock
+\href{https://doi.org/10.1080/00405840802577569}{doi:\nolinkurl{10.1080/00405840802577569}}
+
+
+\end{thebibliography}
